@@ -1,0 +1,28 @@
+{
+  "name": "pi-discover-models",
+  "version": "0.1.0",
+  "description": "Pi extension: discover model IDs and token limits from GET /models on the OpenAI-compatible endpoints you enable in models.json.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "model-discovery",
+    "openai-compatible"
+  ],
+  "files": [
+    "extensions",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/discover-models.test.mjs"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "1.11.0",
+    "@earendil-works/pi-coding-agent": "1.11.0"
+  }
+}
