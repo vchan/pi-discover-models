@@ -2,6 +2,7 @@
   "name": "pi-discover-models",
   "version": "0.1.0",
   "description": "Pi extension: discover model IDs and token limits from GET /models on the OpenAI-compatible endpoints you enable in models.json.",
+  "license": "MIT",
   "type": "module",
   "keywords": [
     "pi-package",
